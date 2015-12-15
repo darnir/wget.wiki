@@ -84,16 +84,16 @@ libmetalink and GnuPG are not absolutely required):
 
   * [Perl], if you wish to generate the wget(1) manpage, or run the tests
     in the tests/ sub directory. Tarball distributions include an
-    already-generated wget.1 manual. The command "make check" runs the test
+    already-generated wget.1 manual. The command `make check` runs the test
     suite written in perl and python (see below). To execute all the tests you
-    need [libwww-perl] and libio-socket-ssl-perl perl library. If "perl
-    -MCPAN -e 'install Bundle::LWP'" fails then you most likely don't have
+    need [libwww-perl] and [libio-socket-ssl-perl] perl library. If `perl
+    -MCPAN -e 'install Bundle::LWP'` fails then you most likely don't have
     cpan module installed. First download [CPAN] and [install CPAN]. Then
-    execute "perl -MCPAN -e 'install Bundle::LWP'". Now "make check" should
-    pass most of the tests in the test suite.
+    execute `perl -MCPAN -e 'install Bundle::LWP'`. Now `make check` should
+    pass all of the tests in the test suite.
 
   * [Python 3], if you want to run the tests in the testenv/ subdirectory.
-    Keep in mind that "make check" will try to run all the perl and python
+    Keep in mind that `make check` will try to run all the perl and python
     tests. More information about the test suite below in the section
     "Testing and development".
 
@@ -107,7 +107,7 @@ libmetalink and GnuPG are not absolutely required):
     Support), which is enabled by default. If you do not have gettext,
     you can compile without it by specifying --disable-nls to the
     ./configure script. This is true regardless of where you obtained
-    the source you're building. NOTE: if you get errors about
+    the source you're building. **NOTE:** if you get errors about
     AM_GNU_GETTEXT and/or AM_INTL_SUBDIR, you probably have a buggy
     version of GNU m4. Upgrade to the latest version. You may also need
     to export M4=<new m4 path>, to be sure that autoconf/automake use
@@ -115,7 +115,7 @@ libmetalink and GnuPG are not absolutely required):
 
   * [GnuTLS] to allow encrypted data transfer (HTTPS).
     You need the header files and the library installed.
-    As an alternative, you can use [30]OpenSSL by specifying
+    As an alternative, you can use [OpenSSL] by specifying
     --with-ssl=openssl to the ./configure script.
     If you do not want HTTPS support, specify --without-ssl to the
     ./configure script.
@@ -124,7 +124,7 @@ libmetalink and GnuPG are not absolutely required):
     below).
 
   * [OpenSSL] to allow encrypted data transfer (HTTPS) an
-    alternative to [31]GnuTLS.
+    alternative to [GnuTLS].
     You need the header files and the library installed.
     If you want to compile+link a non-system library version use
     --with-libssl-prefix (or if having pkg-config: see description below).
@@ -136,7 +136,7 @@ libmetalink and GnuPG are not absolutely required):
     On GNU systems, the functionality provided by libiconv is already
     present in the system libraries.
 
-  * [git] is used to fetch gnulib files trough the bootstrap.sh script.
+  * [git] is used to fetch gnulib files through the bootstrap.sh script.
 
   * [libpsl] is required for using a public suffix list to check for valid
     cookie domains. You need the header files and the library installed.
@@ -154,34 +154,42 @@ libmetalink and GnuPG are not absolutely required):
     the line starting with prefix=). Before you execute the ./configure
     script, set (and export) PKG_CONFIG_PATH to the directory where you
     saved the .pc file. Example:
+    ```
     $ PKG_CONFIG_PATH="." ./configure
+    ```
 
   * [libmetalink] is needed to enable Metalink files support.
 
   * [GnuPG] with GPGME is used to verify GPG-signed Metalink resources.
 
+For those who might be confused as to what to do once they check out
+the source code, considering configure and Makefile do not yet exist at
+that point, a shell script called bootstrap has been provided. After
+calling ./bootstrap you're ready to build GNU Wget in the normal
+fashion, with ./configure and make.
 
-   For those who might be confused as to what to do once they check out
-   the source code, considering configure and Makefile do not yet exist at
-   that point, a shell script called bootstrap has been provided. After
-   calling ./bootstrap you're ready to build GNU Wget in the normal
-   fashion, with ./configure and make.
-
-   So, to sum up, after checking out the source code as described above,
-   you may proceed as follows:
-    1. Change to the topmost GNU Wget directory:
- $  cd wget        # assumes you've cloned a repository to "./wget"
-    2. Generate all the automatically-generated files required prior to
-       configuring the package:
- $  ./bootstrap
-    3. Configure the package and compile it:
- $  ./configure --enable-assert [some_parameters]
- $  make
+So, to sum up, after checking out the source code as described above,
+you may proceed as follows:
+  1. Change to the topmost GNU Wget directory:
+     ```
+     $ cd wget        # assumes you've cloned a repository to "./wget"
+     ```
+  2. Generate all the automatically-generated files required prior to
+     configuring the package:
+     ```
+     $  ./bootstrap
+     ```
+  3. Configure the package and compile it:
+     ```
+     $  ./configure --enable-assert [some_parameters]
+     $  make
+     ```
     4. Hack, compile, test, hack, compile, test...
+
  $  src/wget --version
  GNU Wget 1.12-devel (9cb<t_co>3197bc)
 
-Testing and development
+## Testing and development
 
  All developers are requested to enable the assertions on their development
  builds to ensure a stable codebase. Assertions are added to state certain
@@ -237,8 +245,10 @@ References
   [flex]:        http://flex.sourceforge.net/
   [perl]:        http://www.perl.org/
   [libwww-perl]: http://search.cpan.org/dist/libwww-perl/lib/Bundle/LWP.pm
+  [libio-socket-ssl-perl]: http://search.cpan.org/dist/IO-Socket-SSL/
   [CPAN]:        http://search.cpan.org/CPAN/authors/id/A/AN/ANDK/CPAN-1.9402.tar.gz
   [install CPAN]: http://apthorpe.cynistar.net/code/configuring_cpan.html
+  [Python 3]:     https://www.python.org/
   [texinfo]:      http://www.gnu.org/software/texinfo/
   [gettext]:      http://www.gnu.org/software/gettext/
   [GnuTLS]:       http://www.gnu.org/software/gnutls/
@@ -247,7 +257,10 @@ References
   [libiconv]:     http://www.gnu.org/software/libiconv/
   [Git]:          http://git-scm.com/
   [libpsl]:       https://github.com/rockdaboot/libpsl
-  [PCRE]:         http://www.pcre.org
+  [libpcre]:         http://www.pcre.org
+  [pkg-config]:   https://wiki.freedesktop.org/www/Software/pkg-config/
+  [libmetalink]:  https://launchpad.net/libmetalink
+  [GnuPG]:        https://www.gnupg.org
   36. http://wget.addictivecode.org/CompilingRepoSources?action=edit&editor=text
   37. http://wget.addictivecode.org/CompilingRepoSources
   38. http://wget.addictivecode.org/CompilingRepoSources?action=info
@@ -257,9 +270,7 @@ References
   42. http://moinmo.in/GPL
   43. http://validator.w3.org/check?uri=referer
   44. http://wget.addictivecode.org/WikiLicense
-  45. https://www.python.org/
-  46. https://launchpad.net/libmetalink
-  47. https://www.gnupg.org
+
 
 Copyright (C) 2015 Free Software Foundation, Inc.
 
