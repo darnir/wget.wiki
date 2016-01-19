@@ -1,5 +1,7 @@
 # Frequently Asked Questions
 
+_These were written for the 2015 version of Google Summer of Code. The list of Open Bugs and Projects on offer have not been updated since then. The projects for GSoC 2016 haven't yet been decided, please wait till they're announced or suggest your own._
+
 ## I am interested in GNU Wget. Where do I start?
 Welcome to the community! We're happy you want to join us and contribute to a piece of software that most others simply assume *always works*. To start off, whether you're interested in our Python based projects or our C based projects, you should compile Wget from source and run all the tests successfully. In case you're stuck, it is because:
 
