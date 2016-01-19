@@ -1,4 +1,5 @@
 Add information here about
+
 1. Cloning
 2. Code formatting
 3. Writing tests
