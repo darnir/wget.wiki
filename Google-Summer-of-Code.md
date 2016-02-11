@@ -8,5 +8,6 @@ _students_ and _mentors_ if you think you can improve this page, please do so! I
 
   * [[GSoC: Frequently Asked Questions]]
   * [[GSoC: Proposal Format]]
+  * [[GSoc: Ideas 2016]]
 
 More information about the 2016 edition of GSoC will be available as the program draws nearer
