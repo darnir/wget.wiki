@@ -35,11 +35,11 @@ There are lots of other open bugs and you're welcome to work on any of them. Jus
 Python is only used to write our Test Suite. We use Python 3.x to write our Test Suite and it is located in the `testenv/` directory. Please ping us if you need help navigating the source. We are not aware of any bugs in the test suite as of now. If you find one, please let us know and also try to submit a patch fixing the same. Otherwise, you could try to clean up the code and optimize it in places.
 
 ## What is the best way to contact the mentors?
-There are three potential mentors for GNU Wget during GSoC 2015.
+There are two potential mentors for GNU Wget during GSoC 2016.
 
 * [Giuseppe Scrivano](mailto:gscrivano@gnu.org)
 * [Tim Ruehsen](mailto:tim.ruehsen@gmx.de)
-* [Darshit Shah](mailto:darnir@gmail.com)
+* ~~[Darshit Shah](mailto:darnir@gmail.com)~~ (Backup Mentor)
 
 We will split the mentoring load amongst ourselves based on the number of slots we get this year. If you have any queries or need help with your application for GSoC please do not hesitate to contact us directly. However, please remember to CC each of the mentors in all your emails so that everyone remains on the same page.
 
@@ -53,17 +53,12 @@ Remember, GNU Wget is developed entirely through volunteer effort. Most of the d
 Unlike a lot of the newer projects, Wget's development is **not** done on GitHub. Instead Wget sources are hosted on the Savannah servers at <http://git.savannah.gnu.org/cgit/wget.git>
 
 ## What are the various projects being offered for GSoC by GNU Wget?
-We have a bunch of ideas that we have documented on the [GNU GSoC](http://www.gnu.org/software/soc-projects/ideas-2015.html#wget) page. We're also working on adding more information about these projects on this wiki.
-A list of projects in no particular order is:
-
-* [[FTP Server for Test Suite]]
-* [[Speed up Wget's Download Mechanism]]
-* [[Improve Wget's Security]]
+We have a bunch of ideas that we have documented on the [GNU GSoC](http://www.gnu.org/software/soc-projects/ideas-2016.html#wget) page. We're also working on adding more information about these projects on this wiki. Visit [[GSoC: Ideas 2016]] for an updated list of projects being offered this year
 
 Apart from the ones that we have suggested, we also encourage you to come up with your own ideas. 
 
 ## How do I improve my chances of getting selected for GSoC?
-The absolute most important part of your application for GSoC 2015 is the proposal that you submit. Spend as much time as you can working on writing a spectacular proposal. It should display a good understanding of the problem, your thought process for solving it, expected roadblocks and most importantly a timeline. However, a proposal does not a GSoC application make. We value people who we think will eventually join our community for a longer term and not disappear at the end of the program. Remember, worse than having a project not implemented is someone finishing it and disappearing; because now we need to maintain that codebase.
+The absolute most important part of your application for GSoC 2016 is the proposal that you submit. Spend as much time as you can working on writing a spectacular proposal. It should display a good understanding of the problem, your thought process for solving it, expected roadblocks and most importantly a timeline. However, a proposal alone does not a GSoC application make. We value people who we think will eventually join our community for a longer term and not disappear at the end of the program. Remember, worse than having a project not implemented is someone finishing it and disappearing; because now we need to maintain that codebase.
 
 Ideally, you should also have atleast one commit merged into our code base or in the pipeline when you submit your proposal. This is a basic test that shows that you are capable of compiling the source, reading and understanding it and writing some code to fix a known problem. All very important traits.
 
