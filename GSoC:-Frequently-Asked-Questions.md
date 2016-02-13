@@ -37,6 +37,10 @@ Python is only used to write our Test Suite. We use Python 3.x to write our Test
 ## Are there any non-programming tasks?
 Remember, the program is called "Google Summer of **Code**". You are expected to code during this program. However, we do have a few non programming tasks available right now. Currently, we are in the process of updating and  migrating our old documentation to something newer and cleaner. See the updated [[README]] file for example. Any help in improving this file will be appreciated! Also, you could document your experiences in setting up a development environment as a blog post for others. Or help in improving the [[CONTRIBUTING]] page.
 
+You can also help us set up Continuous Integration tests on various platforms. Take a look at [[Wget: Continuous Integration]] for more information.
+
+Remember, while these are great for community interaction, you **must** complete some programming related tasks for your application to be considered for GSoC.
+
 ## What is the best way to contact the mentors?
 There are two potential mentors for GNU Wget during GSoC 2016.
 
