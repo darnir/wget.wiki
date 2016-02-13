@@ -34,6 +34,9 @@ There are lots of other open bugs and you're welcome to work on any of them. Jus
 ## But these are all about C! I want to work on Python!
 Python is only used to write our Test Suite. We use Python 3.x to write our Test Suite and it is located in the `testenv/` directory. Please ping us if you need help navigating the source. We are not aware of any bugs in the test suite as of now. If you find one, please let us know and also try to submit a patch fixing the same. Otherwise, you could try to clean up the code and optimize it in places.
 
+## Are there any non-programming tasks?
+Remember, the program is called "Google Summer of **Code**". You are expected to code during this program. However, we do have a few non programming tasks available right now. Currently, we are in the process of updating and  migrating our old documentation to something newer and cleaner. See the updated [[README]] file for example. Any help in improving this file will be appreciated! Also, you could document your experiences in setting up a development environment as a blog post for others. Or help in improving the [[CONTRIBUTING]] page.
+
 ## What is the best way to contact the mentors?
 There are two potential mentors for GNU Wget during GSoC 2016.
 
