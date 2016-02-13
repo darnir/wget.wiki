@@ -1,4 +1,4 @@
-# Google Summer of Code '15 Student Proposals
+# Google Summer of Code '16 Student Proposals
 
 GNU Wget participates in Google Summer of Code under the umbrella of the [GNU Project](http://www.google-melange.com/gsoc/org2/google/gsoc2015/gnu). Hence, when submitting your proposal, it is important that you follow the [GNU Student Proposals Guidelines](http://www.gnu.org/software/soc-projects/guidelines.html).
 
