@@ -31,7 +31,7 @@ server since the previous run, and only download the newer files.
 Wget has been designed for robustness over slow or unstable network
 connections; if a download fails due to a network problem, it will keep
 retrying until the whole file has been retrieved. If the server supports
-regetting, it will instruct the server to continue the download from where it
+continuation, it will instruct the server to continue the download from where it
 left off.
 
 Most of the features are configurable, either through command-line options, or
