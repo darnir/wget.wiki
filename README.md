@@ -34,9 +34,6 @@ retrying until the whole file has been retrieved. If the server supports
 regetting, it will instruct the server to continue the download from where it
 left off.
 
-If you are behind a firewall that requires the use of a socks style gateway,
-you can get the socks library and compile wget with support for socks.
-
 Most of the features are configurable, either through command-line options, or
 via initialization file .wgetrc. Wget allows you to install a global startup
 file (/usr/local/etc/wgetrc by default) for site settings.
