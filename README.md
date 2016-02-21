@@ -217,6 +217,12 @@ available to enable such wrappers. If specified, Wget would be run through
 either of them during the test. For example:
 
   ```
+  $ TESTS_ENVIRONMENT="VALGRIND_TESTS=1" make check
+  ```
+
+Or to execute a single test:
+
+  ```
   $ cd testenv
   $ VALGRIND_TESTS=1 ./Test-O.py
   ```
